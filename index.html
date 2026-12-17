@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prosur, casas en venta y alquiler en Aldo Bonzi</title>
+<meta name="description" content="Recorré por dentro las casas en venta y alquiler de Prosur en Aldo Bonzi, Ciudad Evita, La Tablada y Villa Celina.">
+<meta name="theme-color" content="#12352A">
+<meta name="claude:search" content="Propuesta de web para la inmobiliaria Prosur: recorrido por ambientes con fotos grandes, buscador, mapa, propiedades guardadas, pedido de tasación y consultas por WhatsApp. Verde y blanco.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="compartido/logo.png">
+<link rel="preload" as="image" href="compartido/fotos/2618624-1.webp">
+<link rel="stylesheet" href="compartido/fuentes.css">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="sitio">
+<a class="saltar" href="#propiedades">Ir a las propiedades</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="#inicio" aria-label="Prosur, inicio"><img src="compartido/logo.png" alt="" width="60" height="60"></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#recorridos">Recorridos</a>
+    <a href="#propiedades">Propiedades</a>
+    <a href="#duenos">Dueños</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button type="button" class="cab-guardadas" data-guardadas aria-label="Guardadas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15.300 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15.300 12 20 12 20z"/></svg><span data-n hidden></span></button>
+  <a class="boton boton-claro cab-wa" data-wa="Hola, me contacto desde la página web.">Escribinos</a>
+  <button class="menu-boton" id="menuBoton" aria-expanded="false" aria-controls="menu">Menú</button>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menú">
+    <a href="#recorridos">Recorridos</a>
+    <a href="#propiedades">Propiedades</a>
+    <a href="#duenos">Dueños</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="boton boton-claro" data-wa="Hola, me contacto desde la página web.">Escribinos por WhatsApp</a>
+</div>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-foto"><img src="compartido/fotos/2618624-1.webp" alt="Jardín con camino de piedra y casa al fondo, en José Alico 1670, Aldo Bonzi" fetchpriority="high"></div>
+    <div class="hero-texto">
+      <h1>Pasá a conocer tu próxima casa en Aldo&nbsp;Bonzi</h1>
+      <div class="hero-pie">
+        <form class="hero-busca" id="heroBusca" role="search">
+          <label class="solo-voz" for="hb-op">Operación</label><select id="hb-op" name="op"><option value="venta">Comprar</option><option value="alquiler">Alquilar</option></select>
+          <label class="solo-voz" for="hb-t">Barrio, calle o código</label><input id="hb-t" type="search" name="texto" maxlength="60" placeholder="Barrio, calle o código">
+          <button class="boton boton-verde" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="recorridos" id="recorridos" aria-labelledby="t-rec">
+    <div class="entrada">
+      <h2 id="t-rec">Recorrelas por dentro</h2>
+      <p>Elegí un ambiente o deslizá la foto para pasar al siguiente. Tocala para verla a pantalla completa.</p>
+    </div>
+    <div id="escenas"></div>
+  </section>
+
+  <section class="indice" id="propiedades" aria-labelledby="t-prop">
+    <div class="ancho">
+      <div class="indice-cab">
+        <h2 id="t-prop">Todas las propiedades</h2>
+        <div class="controles">
+          <div class="cambio" role="group" aria-label="Operación">
+            <button type="button" data-op="venta" aria-pressed="true">Venta</button>
+            <button type="button" data-op="alquiler" aria-pressed="false">Alquiler</button>
+          </div>
+          <div class="cambio" role="group" aria-label="Cómo verlas">
+            <button type="button" data-modo="lista" aria-pressed="true">Lista</button>
+            <button type="button" data-modo="mapa" aria-pressed="false">Mapa</button>
+          </div>
+        </div>
+      </div>
+      <form class="buscar" id="buscar" role="search">
+        <label class="campo ancha">Código, calle o palabra<input type="search" name="texto" maxlength="60" placeholder="Por ejemplo, quincho"></label>
+        <label class="campo">Tipo<select name="tipo"></select></label>
+        <label class="campo">Barrio<select name="barrio"></select></label>
+        <label class="campo">Dormitorios<select name="dorm"><option value="">Todos</option><option>1</option><option>2</option><option>3</option></select></label>
+        <label class="campo">Precio<select name="tramo"></select></label>
+        <label class="campo">Orden<select name="orden"></select></label>
+      </form>
+      <div class="indice-nota"><p id="nota" aria-live="polite"></p><button type="button" class="enlace" id="quitar" hidden>Quitar filtros</button></div>
+      <ul class="filas" id="filas"></ul>
+      <div class="plano" id="plano" hidden></div>
+    </div>
+  </section>
+
+  <section class="duenos" id="duenos" aria-labelledby="t-due">
+    <div class="duenos-foto"><img src="compartido/fotos/2618624-7.webp" alt="Quincho con parrilla de ladrillo y mesa, abierto al patio" loading="lazy"></div>
+    <div class="duenos-texto">
+      <h2 id="t-due">¿La propiedad es tuya?</h2>
+      <p>Pasanos la dirección y coordinamos una visita para tasarla. También administramos propiedades que ya están alquiladas.</p>
+      <form id="tasacion" novalidate>
+        <fieldset class="opciones"><legend>¿Qué querés hacer?</legend>
+          <label><input type="radio" name="que" value="vender" checked><span>Vender</span></label>
+          <label><input type="radio" name="que" value="alquilar"><span>Alquilar</span></label>
+          <label><input type="radio" name="que" value="administrar"><span>Administrar</span></label>
+        </fieldset>
+        <label class="campo">Dirección de la propiedad<input name="dir" maxlength="80" autocomplete="street-address"><span class="error" role="alert"></span></label>
+        <label class="campo">Tu nombre<input name="nombre" maxlength="60" autocomplete="name"><span class="error" role="alert"></span></label>
+        <button class="boton boton-claro" type="submit">Pedir tasación por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="nosotros" id="nosotros" aria-labelledby="t-nos">
+    <img class="aerea" src="compartido/fotos/aerea.webp" alt="Vista aérea del barrio, con la plaza al centro" loading="lazy">
+    <div class="puerta">
+      <h2 id="t-nos">Una empresa familiar, en el barrio</h2>
+      <p>Prosur tiene más de 20 años en el mercado inmobiliario. Vendemos, alquilamos y administramos propiedades en Aldo Bonzi, Ciudad Evita, La Tablada y Villa Celina.</p>
+      <p>Creemos en el trato cercano, la transparencia y las relaciones duraderas, basadas en la confianza. Te atendemos en la oficina, por teléfono o por WhatsApp, como te quede más cómodo.</p>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto" aria-labelledby="t-con">
+    <div class="ancho">
+      <h2 id="t-con">La puerta está abierta en Lino&nbsp;Lagos&nbsp;1998</h2>
+      <div class="contacto-cols">
+        <div>
+          <h3>Horarios</h3>
+          <dl id="horarios"></dl>
+        </div>
+        <div>
+          <h3>Teléfonos</h3>
+          <p><a class="enlace" id="tel"></a></p>
+          <p><a class="enlace" data-wa="Hola, me contacto desde la página web." id="waNum"></a></p>
+        </div>
+        <div>
+          <h3>Oficina</h3>
+          <p><a class="enlace" id="mapa" target="_blank" rel="noopener">Cómo llegar</a></p>
+          <p><a class="enlace" id="ig" target="_blank" rel="noopener">Instagram</a></p>
+          <p><a class="enlace" id="fb" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+      </div>
+      <div class="escribir">
+        <div><h3>Dejanos tu consulta</h3><p>Se abre WhatsApp con tu mensaje listo para mandar.</p></div>
+        <form id="consulta"></form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <span class="pie-logo"><img src="compartido/logo.png" alt="Prosur" width="76" height="76" loading="lazy"></span>
+  <p>Venta, alquiler y administración de propiedades en Aldo Bonzi, La Matanza.</p>
+  <a href="#inicio">Volver arriba</a>
+</footer>
+</div>
+
+<dialog class="guardadas" id="guardadas" aria-labelledby="t-gua"></dialog>
+<div class="casa" id="casa" role="dialog" aria-modal="true" aria-labelledby="casaTitulo" hidden></div>
+<script src="compartido/propiedades.js"></script>
+<script src="compartido/extras.js"></script>
+<script src="compartido/fotos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

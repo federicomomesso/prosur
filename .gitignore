@@ -1,0 +1,9 @@
+# Copia para publicar: la arma una.mjs
+web/
+# Locales
+.claude/
+.wrangler/
+node_modules/
+# Versiones descartadas y portadas viejas
+anteriores/
+compartido/portada-*.webp

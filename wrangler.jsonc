@@ -1,0 +1,6 @@
+{
+  // Publica web/: copia del sitio con solo las fotos que se usan. Link: https://prosur.trono.workers.dev
+  "name": "prosur",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./web" }
+}
