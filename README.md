@@ -1,8 +1,8 @@
 # Prosur
 
-Web de Propiedades Prosur, inmobiliaria familiar en Aldo Bonzi (La Matanza, Buenos Aires).
+Propuesta de diseño de web para Propiedades Prosur, inmobiliaria familiar en Aldo Bonzi (La Matanza, Buenos Aires).
 
-**Sitio:** https://prosur.trono.workers.dev
+**Sitio:** https://prosur.fastudio.com.ar
 
 ![Portada de la web de Prosur](docs/portada.jpg)
 
@@ -32,4 +32,4 @@ Abrí http://localhost:4173
 
 ---
 
-Hecho por [FM estudio](https://fm-estudio.trono.workers.dev)
+Hecho por [FAstudio](https://fastudio.com.ar)
