@@ -1,7 +1,7 @@
 (() => {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const P = PROSUR.propiedades, porCod = c => P.find(p => p.cod === c);
-const calmo = matchMedia('(prefers-reduced-motion:reduce)');
+const calmo = { matches: false };
 const plural = (n, u, v) => `${n}\u00a0${n === 1 ? u : v}`;
 const dorm = p => p.dorm ? plural(p.dorm, 'dormitorio', 'dormitorios') : 'Local comercial';
 const flecha = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d < 0 ? 'M15 4 7 12l8 8' : 'M9 4l8 8-8 8'}"/></svg>`;

@@ -60,7 +60,7 @@ h1{font-size:clamp(42px,7.1vw,112px);line-height:.98;letter-spacing:-.022em;max-
 .hero-pie{display:flex;justify-content:space-between;align-items:flex-end;gap:32px 64px;margin-top:clamp(20px,3.4vh,36px)}
 .hero-pie p{max-width:33em;font-size:18px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px;flex:none}
-@media(prefers-reduced-motion:no-preference){
+@media all{
   .js .hero-foto{clip-path:inset(20% 41% 0 41%)}
   .js .hero-foto img{transform:scale(1.3);transform-origin:50% 70%}
   .js .hero-texto>*{opacity:0}
@@ -276,12 +276,6 @@ h1{font-size:clamp(42px,7.1vw,112px);line-height:.98;letter-spacing:-.022em;max-
   .parecidas ul{grid-template-columns:minmax(0,1fr)}
   .escribir .boton{width:100%}
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .marcador,.proxima img,.cabecera,.menu{transition:none}
-  .casa,.casa.abierta-casa{clip-path:none;transition:opacity 200ms ease}
-}
-
 /* Etiqueta de propuesta, sobre la foto de portada */
 .etiqueta-propuesta{position:absolute!important;border-radius:2px!important;left:auto!important;right:var(--borde);bottom:auto!important;top:104px!important;z-index:5!important}
 
@@ -338,8 +332,6 @@ h1{font-size:clamp(42px,7.1vw,112px);line-height:.98;letter-spacing:-.022em;max-
   #tasacion .boton{width:100%}
   .opciones span{padding:0 15px}
 }
-@media(prefers-reduced-motion:reduce){.guardadas{transition:none}}
-
 /* Cuántas fotos hay de ese ambiente: sobre la miniatura */
 .pasillo button{position:relative}
 .pasillo small{position:absolute;right:6px;top:6px;margin:0;padding:4px 7px;border-radius:3px;background:#fff;color:var(--verde);font-size:14px;font-weight:500;line-height:1}

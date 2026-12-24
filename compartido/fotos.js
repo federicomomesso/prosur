@@ -1,7 +1,7 @@
 /* Fotos de las tres propuestas: tarjeta que se desliza, miniaturas por ambiente, mosaico y visor a pantalla completa. Cargar después de extras.js. */
 (() => {
   const P = window.PROSUR, base = document.currentScript.src.replace(/fotos\.js.*$/, '');
-  const quieto = matchMedia('(prefers-reduced-motion:reduce)');
+  const quieto = { matches: false };
   const VERTICALES = new Set(['2618233-6', '2608213-8', '2608213-10', '2619513-1', '2619513-2', '2619513-3', '2619513-4', '2619513-7', '2619513-6', '2619513-5', '2619513-9', '2619513-8', '2619513-10', '2598622-0', '2598622-3', '2598622-5', '2598622-4', '2598622-6', '209504-3', '2619417-0', '2619417-1', '2619417-2', '2619417-5', '2619417-6', '2619417-4', '2619417-3', '2619417-7', '2619428-0', '2619428-1', '2619428-2', '2619398-0', '2619398-1', '2619398-2', '2619398-4', '2619398-3', '2619420-0', '2619420-2', '2619420-1', '2619420-3']);
   const flecha = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'}"/></svg>`;
   const rotulo = (p, i) => `${p.fotos[i][1]}${p.fotos.length > 1 ? `, ${i + 1} de ${p.fotos.length}` : ''}`;
@@ -50,7 +50,7 @@
 .visor :focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(hover:hover) and (pointer:fine){.visor-tiras button:hover{opacity:1}}
 @media(hover:none) and (max-width:860px){.visor-f{display:none}.visor-tiras button{flex-basis:76px}}
-@media(prefers-reduced-motion:reduce){.mz-fila img{transition:none}}`;
+`;
   document.head.prepend(st);
 
   /* Miniatura de la foto k: todas las de una propiedad vienen en una sola imagen */
